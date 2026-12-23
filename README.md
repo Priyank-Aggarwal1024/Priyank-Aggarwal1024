@@ -1,81 +1,46 @@
-# 💻 Priyank Aggarwal
+# Priyank Aggarwal
 
-**Backend Developer | Fullstack Enthusiast | DSA Lover | Automation Geek**
+**Software engineer: AI agents, WhatsApp automation and full-stack web apps**
 
-Hi! I'm Priyank, a self-driven developer with a strong passion for backend engineering and automation. With hands-on experience building production-level apps using Node.js, Express.js, and MongoDB, I love crafting scalable APIs and clean, modular code. I’ve solved over **700+ LeetCode problems**, giving me a sharp edge in problem-solving, system design, and algorithm optimization.
+I work as a Software Development Engineer at TuteDude, where I'm the tech lead for Hiredude, an AI hiring platform. I work on WhatsApp AI agents, AI-assisted calling, and the Node.js backend behind them.
 
----
+Before that I built web apps for clients, including an order and warehouse system for a sports retailer, delivered through an agency.
 
-## 🚀 Tech Stack & Skills
+## What I work on
 
-**Languages:** JavaScript, Python, C++, Bash
-**Backend:** Node.js, Express.js, FastAPI, Firebase Functions
-**Frontend:** React.js, Next.js, Tailwind CSS, HTML5, CSS3
-**Databases:** MongoDB, MySQL, Firebase Firestore
-**DevOps / Hosting:** AWS EC2/S3, Render, Vercel, Railway, GitHub Actions
-**Authentication:** JWT, OAuth (Google, GitHub), Supabase Auth
-**Testing & Tools:** Postman, Swagger, Git, GitHub, Docker, PM2
-**Automation:** Puppeteer, Selenium, CapSolver, SMSPool API
-**Payment Integrations:** Stripe, Razorpay
-**Other APIs:** Nodemailer, Twilio, REST APIs, CapSolver/2Captcha
+- **AI agents:** WhatsApp and Slack agents that call tools, with human takeover and testing before release
+- **LLM systems:** OpenAI, Gemini and Claude, with fallbacks, cost limits and tracing
+- **Voice and video:** calling, transcripts, call summaries and video interviews
+- **Full-stack apps:** Node.js backends, React frontends, admin panels and payments
 
----
+## Personal project
 
-## 🛠️ Notable Projects
+**[Track My Ranks](https://trackmyranks.com/)**: an SEO keyword rank tracker I designed and built on my own. It covers rank checks by location and device, Google results analysis, reports, subscription billing and an admin panel.
+Stack: Next.js, TypeScript, MongoDB, Redux Toolkit, Razorpay
 
-### 🔹 [Warehouse Management System (Admin Portal)](https://github.com/Priyank-Aggarwal1024/t3-sports)
+## Selected client work (2024 to 2025)
 
-> Built a full-featured warehouse and inventory management dashboard using MERN stack with role-based access control, stock tracking, product CRUD, and automated email confirmations via Nodemailer.
+| Project | What I built | Stack |
+| --- | --- | --- |
+| **T3 Sports** ([store](https://www.t3hockey.com/), [staff portal](https://t3sports.in/)) | Online store and admin panel for a hockey gear retailer, built through an agency: products, orders, warehouses, stock transfers and customer ledger | React, Node.js, Express, MongoDB |
+| **Marvel X** ([demo](https://solana-wallet-mauve.vercel.app/onboarding)) | Complete frontend for a Solana wallet | TypeScript, React |
+| **Send Me Hugs** ([demo](https://sendmehugs.netlify.app/), [code](https://github.com/Priyank-Aggarwal1024/Send-Me-Hugs)) | Frontend for a crowdfunding platform: multi-step fundraiser form and a dashboard with charts | React, Tailwind CSS |
+| **Runes Bridge** ([demo](https://runes-bridge.netlify.app/), [code](https://github.com/Priyank-Aggarwal1024/Runes-Bridge)) | Frontend for a crypto bridge: deposit, withdraw, history and dashboard screens | React, Redux Toolkit, Tailwind CSS |
 
-### 🔹 [Personal Finance Visualizer](https://personal-finance-visualizer-mauve.vercel.app/)
+My recent work is in private company repositories, so most of it isn't visible here.
 
-> A responsive financial dashboard that lets users visualize income vs. expenses using React, Tailwind, and Chart.js.
+## Tech stack
 
-### 🔹 Tinder Account Automation SaaS (WIP)
+- **AI:** agents and tool calling, MCP, Langfuse, OpenAI / Gemini / Anthropic APIs, speech-to-text
+- **Backend:** Node.js, TypeScript, Python, Express, Next.js, BullMQ, Redis, PostgreSQL, MongoDB, Socket.IO, WebRTC, LiveKit
+- **Frontend:** React, Redux Toolkit, Tailwind CSS, Vite
+- **Infrastructure:** Docker, AWS (EC2, S3, CloudWatch), Nginx, Grafana
 
-> Developing a full-fledged platform to automate Tinder account creation using Puppeteer, SMSPool, proxy management, CAPTCHA solving, and crypto payment integration.
+## Also
 
-### 🔹 Flooding: Instagram & TikTok Automation Frontend (React)
+- Contributor to the [Axios documentation site](https://github.com/axios/axios-docs/pull/204)
+- 750+ problems solved on LeetCode
 
-> Built a frontend-only client dashboard to manage accounts, schedule posts, and control devices via WebSocket/API, simulating TikMatrix functionality.
+## Contact
 
----
-
-## 🧠 Problem Solving
-
-* 📈 **700+ DSA Problems Solved** on LeetCode
-* 🧮 Strong understanding of data structures, algorithms, recursion, DP, trees, and graphs
-* ⚙️ Applies optimized solutions in backend and API workflows
-
----
-
-## 💼 Work Experience
-
-### 🔸 Fullstack Developer Intern @ Elanine Creatives *(Jan 2025 - Present)*
-
-* Built a feature-rich admin portal for warehouse management
-* Implemented role-based access, product/stock tracking, and mail integration
-
-### 🔸 Frontend Developer Intern @ TuteDude *(Current)*
-
-* Developed responsive dashboards and interfaces using React.js
-
----
-
-## 📫 Let’s Connect
-
-* 🌐 [GitHub](https://github.com/Priyank-Aggarwal1024)
-* 🔗 [LinkedIn](https://www.linkedin.com/in/priyank-aggarwal-6656a7275/)
-* 📩 Email: [priyanktutorial@gmail.com](mailto:priyanktutorial@gmail.com)
-
-## 📊 LeetCode Stats
-
-- 🟢 **Easy**: 461 / 882  
-- 🟡 **Medium**: 281 / 1861  
-- 🔴 **Hard**: 12 / 843  
-- ✅ **Total Solved**: **754**
-
-I’m constantly working on improving my problem-solving skills by regularly practicing on [LeetCode](https://leetcode.com/u/Priyank_Aggarwal28/).
-
-
-> “Stay curious. Keep building. Learn by shipping.”
+[LinkedIn](https://www.linkedin.com/in/priyank-aggarwal-6656a7275) · [priyanktutorial@gmail.com](mailto:priyanktutorial@gmail.com)
