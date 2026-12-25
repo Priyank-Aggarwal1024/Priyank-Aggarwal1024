@@ -2,7 +2,9 @@
 
 **Software engineer: AI agents, WhatsApp automation and full-stack web apps**
 
-I work as a Software Development Engineer at TuteDude, where I'm the tech lead for Hiredude, an AI hiring platform. I work on WhatsApp AI agents, AI-assisted calling, and the Node.js backend behind them.
+I work as a Software Development Engineer at TuteDude.
+
+I'm the tech lead of Hiredude, a hiring platform. I work on its WhatsApp AI agents, AI-assisted calling, and the Node.js backend behind them.
 
 Before that I built web apps for clients, including an order and warehouse system for a sports retailer, delivered through an agency.
 
